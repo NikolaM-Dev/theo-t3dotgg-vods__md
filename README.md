@@ -4,6 +4,7 @@
 >
 > [🔴 Theo - t3․gg YouTube Channel](https://www.youtube.com/@t3dotgg)
 
+- _2026-12-16_ [Short stream! Talking about astra, ssh, swarms and more](https://www.youtube.com/watch?v=4FM6xzpNBhs)
 - _2026-12-14_ [Codex is so back (and I am too)](https://www.youtube.com/watch?v=DvNdeyHjQAs)
 - _2026-11-12_ [It's too hard to pick](https://www.youtube.com/watch?v=WocUgaXJ0Bg)
 - _2026-11-04_ [I've been thinking a lot lately...](https://www.youtube.com/watch?v=t5NiyP7toYw)
